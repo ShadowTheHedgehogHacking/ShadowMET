@@ -1,4 +1,8 @@
 # ShadowMET
+
+> [!NOTE]
+> This program is archived. See [ShadowToolkit](https://github.com/ShadowTheHedgehogHacking/ShadowToolkit) instead.
+
  Tool to edit .met files used to locate and display text for .fnt files.
 
  Currently requires providing PNG exports of the TXD files for visual data.
